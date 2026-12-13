@@ -2,7 +2,7 @@
 
 I'm a **Forward Deployed Software Engineer at Palantir** in New York. I graduated from Princeton in 2026 with a B.A. in Computer Science and a minor in French Horn Performance. I like building practical tools that people actually use, especially at the intersection of humans and music.
 
-[LinkedIn](https://linkedin.com/in/daniel-h-liu) · [GitHub](https://github.com/daniel-h-liu) · [dhxl2014@gmail.com](mailto:dhxl2014@gmail.com)
+[LinkedIn](https://linkedin.com/in/daniel-h-liu) · [dhxl2014@gmail.com](mailto:dhxl2014@gmail.com)
 
 ## Featured projects
 

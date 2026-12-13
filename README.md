@@ -1,6 +1,6 @@
 # Hi, I'm Daniel 👋
 
-I'm a **Forward Deployed Software Engineer at Palantir** in New York. I graduated from Princeton in 2026 with a B.A. in Computer Science and a minor in French Horn Performance. I like building practical tools that people actually use, especially at the intersection of data, people and music.
+I'm a **Forward Deployed Software Engineer at Palantir** in New York. I graduated from Princeton in 2026 with a B.A. in Computer Science and a minor in French Horn Performance. I like building practical tools that people actually use, especially at the intersection of humans and music.
 
 ### Featured projects
 

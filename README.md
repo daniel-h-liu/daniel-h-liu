@@ -22,4 +22,4 @@ More older projects (hackathon wins, an ID3 decision-tree implementation, a voic
 
 [LinkedIn](https://linkedin.com/in/daniel-h-liu) · [dhxl2014@gmail.com](mailto:dhxl2014@gmail.com)
 
-When I'm not coding, I'm usually conducting or playing horn. At Princeton I was Music Director of Triangle Club and conductor of Camerata.
+When I'm not coding, I'm usually doing something, anything, everything, related to music. Ask me about any shows I'm working on, pieces I'm learning, or my song of the week!
